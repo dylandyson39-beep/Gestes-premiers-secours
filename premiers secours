@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Urgence – Premiers secours Belgique</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>🚑 Urgence – Premiers secours</h1>
+  <p>Guide rapide – Intervenant seul</p>
+</header>
+
+<section class="urgence">
+  <button onclick="location.href='#arret-adulte'">🫀 RCP adulte</button>
+  <button onclick="location.href='#arret-enfant'">🫀 RCP enfant</button>
+  <button onclick="location.href='#etouffement-adulte'">😮‍💨 Étouffement adulte</button>
+  <button onclick="location.href='#etouffement-enfant'">😮‍💨 Étouffement enfant</button>
+  <button onclick="location.href='#brulure'">🔥 Brûlure</button>
+  <button onclick="location.href='#hemorragie'">🩸 Hémorragie</button>
+  <button onclick="location.href='#malaise'">😵‍💫 Malaise</button>
+  <button onclick="location.href='#pls'">🛌 PLS</button>
+  <button onclick="location.href='#dea'">⚡ DEA</button>
+</section>
+
+<!-- ===================== FICHES ===================== -->
+
+<!-- RCP adulte simplifiée -->
+<section id="arret-adulte" class="fiche">
+  <h2>🫀 RCP – Arrêt cardiaque (adulte)</h2>
+  <h3>1️⃣ Stimuler la victime et V.E.S.</h3>
+  <p>Secouer doucement l’épaule et parler à la victime pour stimuler la conscience. Vérifier la respiration pendant <strong>10 secondes</strong>.</p>
+  <h3>2️⃣ Appeler le 112</h3>
+  <p>Appeler immédiatement le <strong>112</strong> en haut-parleur.</p>
+  <h3>3️⃣ Commencer les compressions</h3>
+  <p>Alterner 30 compressions thoraciques / 2 insufflations si formé. Faites simplement des compressions fermes au centre du thorax.</p>
+  <h3>4️⃣ Ne pas arrêter</h3>
+  <p>Continuer jusqu’à l’arrivée des secours. Demander de l’aide autour de vous (par exemple aller chercher un DEA).</p>
+  <p class="alerte">⚠️ Restez calme et concentré.</p>
+</section>
+
+<!-- RCP enfant simplifiée -->
+<section id="arret-enfant" class="fiche">
+  <h2>🫀 RCP – Arrêt cardiaque (enfant)</h2>
+  <h3>1️⃣ Stimuler la victime et V.E.S.</h3>
+  <p>Secouer doucement l’épaule et parler à l’enfant. Vérifier la respiration pendant 10 secondes.</p>
+  <h3>2️⃣ Appeler le 112</h3>
+  <p>Appeler immédiatement le <strong>112</strong> en haut-parleur.</p>
+  <h3>3️⃣ Commencer les compressions</h3>
+  <p>Alterner 30 compressions / 2 insufflations si formé. Utiliser une ou deux mains selon la taille de l’enfant.</p>
+  <h3>4️⃣ Ne pas arrêter</h3>
+  <p>Continuer jusqu’à l’arrivée des secours. Demander de l’aide autour de vous.</p>
+</section>
+
+<!-- Étouffement adulte -->
+<section id="etouffement-adulte" class="fiche">
+  <h2>😮‍💨 Étouffement adulte conscient</h2>
+  <h3>1️⃣ Encourager à tousser</h3>
+  <p>Laisser la personne essayer d’expulser l’objet.</p>
+  <h3>2️⃣ Claques dans le dos</h3>
+  <p>5 claques fermes entre les omoplates.</p>
+  <h3>3️⃣ Compressions abdominales</h3>
+  <p>5 poussées abdominales si obstruction persistante.</p>
+  <h3>4️⃣ Appeler le 112</h3>
+  <p>Si obstruction persistante ou perte de conscience.</p>
+</section>
+
+<!-- Étouffement enfant -->
+<section id="etouffement-enfant" class="fiche">
+  <h2>😮‍💨 Étouffement enfant conscient</h2>
+  <h3>1️⃣ Encourager à tousser</h3>
+  <p>Laisser l’enfant essayer d’expulser l’objet.</p>
+  <h3>2️⃣ Claques dans le dos</h3>
+  <p>5 claques fermes entre les omoplates.</p>
+  <h3>3️⃣ Compressions abdominales</h3>
+  <p>5 poussées abdominales si obstruction persistante.</p>
+  <h3>4️⃣ Appeler le 112</h3>
+  <p>Si obstruction persistante ou perte de conscience.</p>
+</section>
+
+<!-- Brûlure -->
+<section id="brulure" class="fiche">
+  <h2>🔥 Brûlure</h2>
+  <h3>1️⃣ Refroidir</h3>
+  <p>Refroidir la brûlure pendant 20 minutes avec de l’eau à 20 °C, à 20 cm de distance (règle du 3×20).</p>
+  <h3>2️⃣ Ne pas percer les cloques</h3>
+  <p>Ne jamais percer les cloques, appliquer un pansement stérile si nécessaire.</p>
+  <h3>3️⃣ Protection</h3>
+  <p>Couvrir la brûlure avec un linge propre ou un pansement stérile.</p>
+  <h3>4️⃣ Appeler le 112</h3>
+  <p>Si brûlure étendue, visage, mains, pieds, zones génitales ou signes de choc.</p>
+</section>
+
+<!-- Hémorragie -->
+<section id="hemorragie" class="fiche">
+  <h2>🩸 Hémorragie grave</h2>
+  <h3>1️⃣ Allonger la victime</h3>
+  <p>Allonger la personne et surélever les jambes si possible.</p>
+  <h3>2️⃣ Compression directe</h3>
+  <p>Appuyer fortement sur la plaie avec un linge propre ou un pansement compressif.</p>
+  <h3>3️⃣ Maintenir la pression</h3>
+  <p>Ne pas retirer le linge, ajouter un second pansement si nécessaire.</p>
+  <h3>4️⃣ Appeler le 112</h3>
+  <p>Informer des saignements et de l’état de conscience.</p>
+</section>
+
+<!-- Malaise -->
+<section id="malaise" class="fiche">
+  <h2>😵‍💫 Malaise</h2>
+  <h3>1️⃣ Allonger la personne</h3>
+  <p>Mettre au repos sur le dos, lever légèrement les jambes si possible.</p>
+  <h3>2️⃣ Desserer les vêtements</h3>
+  <p>Faciliter la respiration et la circulation.</p>
+  <h3>3️⃣ Surveiller</h3>
+  <p>Respiration, conscience, température, sueur.</p>
+  <h3>4️⃣ Appeler le 112 si aggravation</h3>
+  <p>Si perte de connaissance, convulsions, douleurs thoraciques.</p>
+</section>
+
+<!-- PLS -->
+<section id="pls" class="fiche">
+  <h2>🛌 Position latérale de sécurité (PLS)</h2>
+  <h3>1️⃣ Vérifier la respiration</h3>
+  <p>Si la victime respire mais est inconsciente, préparer la PLS.</p>
+  <h3>2️⃣ Positionner les bras</h3>
+  <p>Bras le plus proche de vous à 90°, l’autre sur la poitrine.</p>
+  <h3>3️⃣ Basculer sur le côté</h3>
+  <p>Placer la jambe opposée à angle droit pour stabiliser la position.</p>
+  <h3>4️⃣ Surveiller la respiration</h3>
+  <p>Ne jamais laisser seule la personne inconsciente.</p>
+</section>
+
+<!-- Carte DEA -->
+<section id="dea" class="fiche">
+  <h2>⚡ Localiser un DEA</h2>
+  <iframe src="https://www.aedbelgie.be/" title="Carte DEA Belgique"></iframe>
+  <p class="note">Appelez toujours le <strong>112</strong> en priorité.</p>
+</section>
+
+<footer>
+  <p>⚠️ Ne remplace pas une formation officielle – Belgique</p>
+</footer>
+
+</body>
+</html>
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background: #f5f5f5;
+  color: #333;
+  line-height: 1.5;
+  scroll-behavior: smooth;
+}
+
+header {
+  background-color: #c62828;
+  color: white;
+  text-align: center;
+  padding: 1.5rem 1rem;
+}
+
+header h1 { margin: 0; font-size: 2rem; }
+header p { margin: 0.5rem 0 0 0; font-size: 1.1rem; }
+
+.urgence {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 10px;
+  padding: 1rem;
+}
+
+.urgence button {
+  padding: 1rem;
+  font-size: 1rem;
+  border: none;
+  border-radius: 10px;
+  background-color: #e53935;
+  color: white;
+  cursor: pointer;
+  transition: background 0.3s, transform 0.2s;
+}
+
+.urgence button:hover { background-color: #b71c1c; transform: scale(1.05); }
+
+.fiche {
+  background-color: white;
+  margin: 1rem;
+  padding: 1.5rem;
+  border-radius: 10px;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+}
+
+.fiche h2 { margin-top: 0; color: #c62828; }
+.fiche h3 { margin-bottom: 0.3rem; margin-top: 1rem; color: #e53935; }
+.fiche ul, .fiche ol { margin: 0.5rem 0 0.5rem 1.5rem; }
+.fiche .alerte { background-color: #ffe0e0; padding: 10px; border-radius: 5px; font-weight: bold; }
+
+.note { text-align: center; font-size: 0.9rem; margin-top: 0.5rem; }
+
+footer { text-align: center; font-size: 0.85rem; padding: 1rem; background-color: #eee; color: #555; }
+
+iframe { border-radius: 10px; margin-top: 0.5rem; width: 100%; height: 400px; }
+
+@media (max-width: 600px) {
+  header h1 { font-size: 1.5rem; }
+  .urgence { grid-template-columns: 1fr; }
+  .urgence button { font-size: 1rem; padding: 0.8rem; }
+  .fiche { padding: 1rem; }
+  iframe { height: 300px; }
+}
